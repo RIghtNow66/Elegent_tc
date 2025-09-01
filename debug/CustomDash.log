@@ -1,0 +1,4 @@
+﻿   Qt/MSBuild: 3.4.1.0
+  Reading Qt configuration (D:/QT/5.15.2/msvc2015_64/bin/qmake)
+   Qt: 5.15.2
+  CustomDash.vcxproj -> D:\QTlearn\CustomDash\debug\CustomDash.exe
